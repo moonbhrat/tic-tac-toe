@@ -42,6 +42,7 @@ tic-tac-toe
 ## 📌 Author
 
 **Shashank Srivastava**
+Live link:https://tic-tac-toe-kappa-seven-40.vercel.app/
 
 
 
